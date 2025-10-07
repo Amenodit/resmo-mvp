@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2>Candidate Dashboard</h2>
+    <div class="upload-section">
+        <input type="file" id="resumeInput">
+        <button id="uploadBtn">Upload Resume</button>
+    </div>
+    <div id="loading" style="display:none;">Analyzing resume...</div>
+    <div id="matchScore" class="card"></div>
+    <div id="feedback" class="card">
+        <div class="strengths">
+            <h3>Strengths</h3>
+            <ul></ul>
+        </div>
+        <div class="improvements">
+            <h3>Areas for Improvement</h3>
+            <ul></ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
